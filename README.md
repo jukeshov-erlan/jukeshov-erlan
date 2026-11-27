@@ -64,11 +64,8 @@ public class Erlan {
 ## 🛠 Tech stack
 
 <div align="center">
-
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,maven,git,github,idea,postman&perline=9" />
-
-<br/><br/>
-
+<br/>
 <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
 <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" />
 <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" />
@@ -77,22 +74,10 @@ public class Erlan {
 <img src="https://img.shields.io/badge/Mockito-78A641?style=flat-square" />
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
 <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" />
-
 <br/><br/>
-
-<sub><b>Also familiar with</b></sub><br/>
+<sub><b>Also familiar with</b></sub>
+<br/>
 <img src="https://skillicons.dev/icons?i=js,ts,react,python&perline=4" />
-
-</div>
-
-## 📈 Activity
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=jukeshov-erlan&theme=github-dark-blue&hide_border=true&background=0d1117" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jukeshov-erlan&bg_color=0d1117&color=2F81F7&line=2F81F7&point=ffffff&area=true&hide_border=true" width="100%" />
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,50:1f3a5f,100:0d1117&height=110&section=footer" width="100%" />
